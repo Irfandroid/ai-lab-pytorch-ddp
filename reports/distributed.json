@@ -1,0 +1,28 @@
+{
+  "world_size": 2,
+  "backend": "gloo",
+  "samples": 768,
+  "epochs": 2,
+  "seconds": 0.764,
+  "samples_per_second": 2010.5,
+  "ranks": [
+    {
+      "rank": 0,
+      "samples": 384,
+      "losses": [
+        1.0787,
+        0.197
+      ],
+      "checksum": -1.4815
+    },
+    {
+      "rank": 1,
+      "samples": 384,
+      "losses": [
+        1.0018,
+        0.1906
+      ],
+      "checksum": -1.4815
+    }
+  ]
+}
